@@ -1,0 +1,127 @@
+{
+  "workbench.iconTheme": "material-icon-theme",
+  "gitlens.ai.model": "vscode",
+  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+  "workbench.colorTheme": "Cursor Dark",
+  // "editor.fontFamily": "CaskaydiaCove Nerd Font Mono",
+  // "editor.fontFamily": "FiraCode Nerd Font Mono",
+  "editor.fontFamily": "JetBrainsMono Nerd Font Mono",
+  "editor.fontWeight": "750",
+  "editor.fontSize": 16,
+  "editor.fontLigatures": true,
+  "editor.lineHeight": 1.625,
+  "terminal.integrated.altClickMovesCursor": true,
+  "terminal.integrated.cursorBlinking": true,
+  "terminal.integrated.cursorStyleInactive": "underline",
+  "terminal.integrated.cursorStyle": "underline",
+  "terminal.integrated.fontFamily": "MesloLGS NF",
+  "terminal.integrated.fontSize": 12,
+  "terminal.integrated.fontWeight": "500",
+  "terminal.integrated.lineHeight": 1.5,
+  "editor.parameterHints.enabled": true,
+  "editor.minimap.enabled": false,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "editor.tabSize": 4,
+  "editor.inlineSuggest.enabled": true,
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": true
+  },
+  "window.zoomLevel": 0,
+  "prettier.tabWidth": 4,
+  "editor.indentSize": "tabSize",
+  "editor.cursorBlinking": "smooth",
+  "editor.cursorSmoothCaretAnimation": "on",
+  "inline-parameters.enabled": true,
+  "go.toolsManagement.autoUpdate": true,
+  "go.inlayHints.constantValues": true,
+  "go.inlayHints.parameterNames": true,
+  "go.inlayHints.functionTypeParameters": true,
+  "go.inlayHints.compositeLiteralFields": true,
+  "go.diagnostic.vulncheck": "Off",
+  "go.delveConfig": {
+    "dlvFlags": ["--check-go-version=false"]
+  },
+  "[go]": {
+    "editor.defaultFormatter": "golang.go",
+    "editor.inlayHints.enabled": "on",
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit"
+    }
+  },
+  "go.lintTool": "golint",
+  "go.formatTool": "goimports",
+  "go.lintFlags": ["--disable=all"],
+  "go.lintOnSave": "off",
+  "gopls": {
+    "ui.diagnostic.staticcheck": false
+  },
+  "[dart]": {
+    "editor.defaultFormatter": "Dart-Code.dart-code",
+    "editor.codeActionsOnSave": {
+      "quickfix.insertSemicolon": "explicit"
+    }
+  },
+  "[json]": {
+    "editor.formatOnSave": false,
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2,
+    "editor.autoIndent": "advanced",
+    "diffEditor.ignoreTrimWhitespace": false,
+    "editor.defaultColorDecorators": "never",
+    "editor.quickSuggestions": {
+      "strings": "on"
+    },
+    "editor.indentSize": "tabSize",
+    "prettier.tabWidth": 2
+  },
+  "[jsonc]": {
+    "editor.formatOnSave": false,
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2,
+    "editor.autoIndent": "advanced",
+    "diffEditor.ignoreTrimWhitespace": false,
+    "editor.defaultColorDecorators": "never",
+    "editor.quickSuggestions": {
+      "strings": "on"
+    },
+    "editor.indentSize": "tabSize",
+    "prettier.tabWidth": 2
+  },
+  "[php]": {
+    "editor.defaultFormatter": "bmewburn.vscode-intelephense-client",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.fixAll": "always",
+      "source.fixAll.eslint": "always",
+      "source.organizeImports": "always",
+      "source.addMissingImports": "always"
+    }
+    // "editor.codeActionsOnSave": {
+    //   "source.fixAll": "never",
+    //    "source.organizeImports": "never"
+    // }
+  },
+  "[yaml]": {
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2,
+    "editor.autoIndent": "advanced",
+    "diffEditor.ignoreTrimWhitespace": false,
+    "editor.defaultColorDecorators": "never",
+    "editor.quickSuggestions": {
+      "strings": "on"
+    },
+    "editor.indentSize": "tabSize",
+    "prettier.tabWidth": 2
+  },
+  "git.openRepositoryInParentFolders": "never",
+  "redhat.telemetry.enabled": true,
+  "workbench.startupEditor": "none",
+  "terminal.integrated.smoothScrolling": true,
+  "diffEditor.ignoreTrimWhitespace": true,
+  "go.alternateTools": {},
+  "go.goroot": "/opt/homebrew/Cellar/go/1.25.5/libexec",
+  "editor.accessibilitySupport": "off"
+}

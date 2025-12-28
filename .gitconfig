@@ -1,0 +1,7 @@
+[user]
+        email = faiz.hafidza@code.id
+        name = Faiz Mohammad Hafidza
+[pull]
+        rebase = false
+[core]
+        editor = nano
